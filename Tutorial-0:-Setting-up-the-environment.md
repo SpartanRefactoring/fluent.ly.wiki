@@ -26,7 +26,7 @@ Here is what you should do to get started:
 
 9. After the import is done, make sure the project pass all the unit tests by right click on the project folder in eclipse -> run as -> junit test
 
-**Note, we will not grade this first assignment but we expcect you all to arrive to class on Wednesday after completing all the above stages**
+**Note, we will not grade thiד assignment but it is mandatory to complete the above stages before class on Wednesday**
 
 # What is version control?
 - Software tools that help a software team manage changes to source code over time.
